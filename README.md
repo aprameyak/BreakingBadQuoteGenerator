@@ -23,4 +23,4 @@
 
 ## Deployment
 
-Visit the live site at [https://breakingbadquotes-puce.vercel.app](https://breakingbadquotes-puce.vercel.app)
+Visit the live site at [https://breakingbadquotes.aprameyak.workers.dev](https://breakingbadquotes.aprameyak.workers.dev)
