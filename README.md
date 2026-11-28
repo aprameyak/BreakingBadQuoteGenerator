@@ -23,4 +23,4 @@
 
 ## Deployment
 
-Visit the live site at [https://breakingbadquotes.aprameyak.workers.dev](https://breakingbadquotes.aprameyak.workers.dev)
+Visit the live site at [https://breakingbadquotes.aprameyakannan.com](https://breakingbadquotes.aprameyakannan.com)
