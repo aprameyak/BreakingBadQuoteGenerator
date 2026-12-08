@@ -1,26 +1,54 @@
 # BreakingBadQuoteGenerator
 
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB&style=for-the-badge)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
+A single-page app that shows random Breaking Bad quotes.
 
-## About
+## Overview
 
-**BreakingBadQuoteGenerator** is a single-page web app that surfaces random quotes from Breaking Bad on demand. Built with **React** and **TypeScript**, it fetches from a public Breaking Bad quote API and displays the quote alongside the character who said it, updating instantly on each button press without a page reload.
+BreakingBadQuoteGenerator fetches a random quote from a public Breaking Bad quotes API and shows it with the character who said it. Pressing the button loads a new quote without reloading the page.
 
 ## Features
 
-- Fetches random quotes from the Breaking Bad API on each request
-- Displays the quote text and character attribution together
-- Generate button triggers a new quote fetch with no page reload
-- Custom React hook (`useQuote`) encapsulates all fetching and state logic
-- Dedicated service layer (`quoteService`) separates API calls from UI components
-- Typed with TypeScript throughout — props, API responses, and state all have explicit types
+- Fetches a random quote on each request
+- Shows the quote text with its character attribution
+- Generates a new quote without a page reload
+- `useQuote` hook that holds all fetching and state logic
+- `quoteService` layer that keeps API calls out of the UI components
+- Typed with TypeScript for props, responses and state
 
-## Technology Stack
+## Tech Stack
 
-- **Frontend**: React, TypeScript
-- **API**: Breaking Bad Quotes API
+- **Language:** TypeScript
+- **Framework:** React
+- **Tools:** Vite, Jest and Testing Library, Vercel Analytics, Wrangler (Cloudflare)
 
-## Deployment
+## Architecture
 
-Visit the live site at [https://breakingbadquotes.aprameyakannan.com](https://breakingbadquotes.aprameyakannan.com)
+A React single-page app. UI components consume the `useQuote` hook, which calls the `quoteService` module to reach the quotes API. `src/App.tsx` composes the page.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js and npm
+
+### Installation
+
+```sh
+git clone https://github.com/aprameyak/BreakingBadQuoteGenerator.git
+cd BreakingBadQuoteGenerator
+npm install
+```
+
+### Usage
+
+```sh
+npm start
+```
+
+Other scripts: `npm run build`, `npm test`, `npm run type-check`, `npm run preview`.
+
+Live site: https://breakingbadquotes.aprameyakannan.com
+
+## License
+
+MIT. See [LICENSE](LICENSE).
